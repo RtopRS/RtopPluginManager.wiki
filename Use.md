@@ -42,3 +42,39 @@ This page contains all information on how to use RtopPluginManager.
         ```bash
         rtpm -Sz "https://github.com/RtopRS/PluginTemplate.git"
         ```
+
+## Search command<br>
+**Flags**: -Q --search<br>
+**Description**: This command allows you to search for a plugin by its name in all the repositories of downloaded plugins.<br>
+**Arguments**: You can fill in a list of plugins to search.<br>
+**Example**:<br>
+```bash
+rtpm -Q some another plugin
+```
+
+## Uninstall command<br>
+**Flags**: -U --uninstall<br>
+**Description**: This command allows you to uninstall one or several plugins.<br>
+**Arguments**: You can fill in a list of plugins to uninstall.<br>
+**Example**:<br>
+```bash
+rtpm -U some another plugin
+```
+
+## Add repository command<br>
+**Flags**: -A --add-repository<br>
+**Description**: This command allows you to add custom Rtop plugin repository.<br>
+**Argument**: A repository URL.<br>
+**Example**:<br>
+```bash
+rtpm -A "https://github.com/RtopRS/PluginsRepository"
+```
+
+## Remove repository command<br>
+**Flags**: -R --remove-repository<br>
+**Description**: This command allows you to remove custom Rtop plugin repository.<br>
+**Argument**: A repository URL.<br>
+**Example**:<br>
+```bash
+rtpm -R "https://github.com/RtopRS/PluginsRepository"
+```
