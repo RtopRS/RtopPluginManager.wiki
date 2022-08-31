@@ -15,7 +15,7 @@ This page contains all information on how to use RtopPluginManager.
     ```bash
     rtpm -Sd
     ```
-* **--update -u**<br>
+* **--update -u**<br>\n\n
     **Description**: This command allows to update all the repositories of plugins.<br>
     **Examples**:
     * Simple update of repositories
