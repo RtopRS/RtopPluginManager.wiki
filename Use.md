@@ -15,7 +15,7 @@ This page contains all information on how to use RtopPluginManager.
     ```bash
     rtpm -Sd
     ```
-* **--update -u**<br>\n\n
+* **--update -u**<br>
     **Description**: This command allows to update all the repositories of plugins.<br>
     **Examples**:
     * Simple update of repositories
@@ -25,4 +25,20 @@ This page contains all information on how to use RtopPluginManager.
     * Updating repositories and plugins 
         ```bash
         rtpm -Sud
+        ```
+* **Arguments**<br>
+        **Description**: You can fill in a list of plugins you want to install.<br>
+        **Note**: By using the `--unsecure-git-url` or `-z` flag, you can set the URL of a git repository that contains a single plugin to install it.<br>
+    **Examples**:
+    * Install some plugins
+        ```bash
+        rtpm -S some another plugin
+        ```
+    * Updating repositories and install plugins
+        ```bash
+        rtpm -Su some another plugin
+        ```
+    * Use of flag `--unsecure-git-url`
+        ```bash
+        rtpm -Sz "https://github.com/RtopRS/PluginTemplate.git"
         ```
