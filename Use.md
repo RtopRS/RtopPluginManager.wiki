@@ -3,10 +3,8 @@ This page contains all information on how to use RtopPluginManager.
 # List of available commands
 
 ## Install command
-**Flags**: -S --install
-<br>
-**Description**: This command allows to install plugins, to update plugin repositories and to update plugins.
-<br>
+**Flags**: -S --install<br>
+**Description**: This command allows to install plugins, to update plugin repositories and to update plugins.<br>
 **Sub-flags**:
 * **--upgrade -d**<br>
     **Description**: This command allows to update all the plugins.<br>
@@ -22,7 +20,7 @@ This page contains all information on how to use RtopPluginManager.
         ```bash
         rtpm -Su
         ```
-    * Updating repositories and plugins 
+    * Updating repositories and plugins
         ```bash
         rtpm -Sud
         ```
@@ -78,3 +76,32 @@ rtpm -A "https://github.com/RtopRS/PluginsRepository"
 ```bash
 rtpm -R "https://github.com/RtopRS/PluginsRepository"
 ```
+
+## Infos command
+**Flags**: -I --infos<br>
+**Description**: This command allows to get some information about plugin or repository.<br>
+**Sub-flags**:
+* **--repository -r**<br>
+    **Description**: This command allows to get some information about a repository.<br>
+    **Note**: This flag can be associated with the `-a` flag to list all repositories present.<br>
+    **Example**:<br>
+    * Get information about Rtop official repository
+        ```bash
+        rtpm -Ir rtop
+        ```
+    * List installed repositories
+        ```bash
+        rtpm -Ira
+        ```
+* **--plugin -p**<br>
+    **Description**: This command allows to get some information about a plugin.<br>
+    **Note**: This flag can be associated with the `-a` flag to list all plugins present.<br>
+    **Example**:
+    * Get information about some plugins
+        ```bash
+        rtpm -Ip some plugin
+        ```
+    * List installed plugins
+        ```bash
+        rtpm -Ipa
+        ```
