@@ -1,6 +1,10 @@
 This wiki page explains how to create a plugin manifest.
 
-Here is the example used in the repository containing the Rtop example plugin:
+**Before starting, very important information, if you want to publish a plugin on the official Rtop directory, you must use indentations with two spaces.**
+
+Other information for the naming of manifest files, in the case of a plugin directory name it: `[plugin-id].json`, example: `test.json` and in the case of a single plugin in a git repository name it `manifest.json`.
+
+Here is the example used in the repository containing [**the Rtop example plugin**](https://github.com/RtopRS/PluginTemplate):
 ```json
 {
   "id": "template",
