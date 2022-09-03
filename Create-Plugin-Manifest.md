@@ -15,10 +15,7 @@ Here is the example used in the repository containing [**the Rtop example plugin
   "author": "Rtop Development Team",
   "license": "MPL-2.0",
   "os": [],
-  "arch": [],
-  "provided_widgets": [
-    "template"
-  ]
+  "arch": []
 }
 ```
 
@@ -33,4 +30,3 @@ Usefulness of each element:
 * `license` → The license of your repository, you must use the keyword of the license and not its full name example: `MPL-2.0` or `gpl-3.0`, a list is present [here](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 * `os` → The list of OS that your plugin supports, in case all OS are supported you can leave the list empty or omit it, otherwise here is an example: `["linux", "darwin"]`, here the plugin will only install on Linux and MacOS systems otherwise RTPM will display an error message and cancel the plugin installation.
 * `arch` → The list of architectures that your plugin supports, as for plugins you can leave it empty or omit it if all are supported. If not, here is an example: `["i686", "x86_64"]`.
-* `provided_widgets` → Useful parameter in the Rtop plugin config, it will be removed in the next release and is therefore not documented.
